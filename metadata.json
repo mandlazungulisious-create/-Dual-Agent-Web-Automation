@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Dual-Agent Web Automation",
+  "description": "High-performance web automation prototype with a dual-agent architecture: Strategist (Blue) and Executor (Red).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
